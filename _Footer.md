@@ -1,1 +1,1 @@
-### Gunbamz Study - Rendering 2025.01.20 ~ 2025.01.26
+#### Gunbamz Study [week1] Rendering (2025.01.20 ~ 2025.01.26)
